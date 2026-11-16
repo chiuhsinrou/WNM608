@@ -1,3 +1,10 @@
+<?php
+
+include_once "lib/php/functions.php";
+include_once "parts/templates.php";
+
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -73,15 +80,16 @@
 		<div class="col-xs-12 col-md-4">
 			<div class="card soft">
 				<h2>Order Summary</h2>
-				<p>Pillow × 1 — $49.95</p>
-				<table class="table lined horizontal">
-					<tbody>
-						<tr><td>Subtotal</td><td>$49.95</td></tr>
-						<tr><td>Shipping</td><td>$6.00</td></tr>
-						<tr><td>Tax</td><td>$4.50</td></tr>
-						<tr><th>Order Total</th><td><strong>$60.45</strong></td></tr>
-					</tbody>
-				</table>
+				
+				<?php foreach (getCartItems() as $item): ?>
+    				<p>
+        				<?= $item->name ?> × <?= $item->amount ?>
+        				— $<?= number_format($item->total, 2) ?>
+    				</p>
+							<?php endforeach; ?>
+
+							<?= cartTotals() ?>
+
 				<p>Sample order for this checkout demo.</p>
 				<a href="product_list.php">Back to Shop</a>
 			</div>
