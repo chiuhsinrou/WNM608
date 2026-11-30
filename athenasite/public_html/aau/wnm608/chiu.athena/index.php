@@ -1,6 +1,7 @@
 <?php
 
 include_once "lib/php/functions.php";
+include_once "parts/templates.php";
 
 ?>
 <!DOCTYPE html>
@@ -17,9 +18,16 @@ include_once "lib/php/functions.php";
 	
 	<div class="container">
 		<div class="card hard">
-			<h2>Welcome to HYGGE</h2>
+			<h1>Welcome to HYGGE</h1>
 
-			<p>Modern Furniture</p>
+			<h2>Modern Furniture</h2>
+
+			<div class="container">
+				<h3>Latest Furniture</h3>
+				<?php recommendedCategory("furniture"); ?>
+				<h3>Latest Kitchen</h3>
+				<?php recommendedCategory("kitchen"); ?>
+			</div>
 			<p><a href="product_list.php">View Collection &rarr;</a></p>
 		</div>
 	</div>

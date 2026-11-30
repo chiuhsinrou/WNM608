@@ -59,6 +59,7 @@ $image_elements = array_reduce($images,function($r,$o){
 
             <div class="card-section">
                 <h2 class="product-title"><?= $product->name ?></h2>
+                <div class="product-category"><?= $product->category ?></div>
                 <div class="product-price">&dollar;<?= $product->price ?></div>
             </div>
 
@@ -92,7 +93,13 @@ $image_elements = array_reduce($images,function($r,$o){
 <div class="card soft dark">
     <p><?= $product->description ?></p>
 </div>
-
+   
+   <div class="recommended-products">
+    <h2>Recommended Products</h2>
+    <?php
+        recommendedSimilar($product->category,$product->id);
+    ?>
+</div>
 </div>
 
 </body>
