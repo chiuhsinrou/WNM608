@@ -25,11 +25,20 @@
             <h2>Product List</h2>
 
 
-            <div class="form-control">
+            <!--<div class="form-control">
                 <form class="hotdog light" id="product-search">
                     <input type="search" placeholder="Search Products">
                 </form>
-            </div>
+            </div>-->
+
+            <div class="form-control">
+                    <form class="hotdog" id="product-search">
+                        <input type="search" placeholder="Search Products">
+                        <button type="submit" class="form-button">Search</button>
+                    </form>
+                </div>
+
+
 
             <div class="form-control">
                 <div class="card soft">

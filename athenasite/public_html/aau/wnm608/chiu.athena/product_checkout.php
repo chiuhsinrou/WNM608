@@ -22,12 +22,10 @@ include_once "parts/templates.php";
 			<h2>Checkout</h2>
 			
 				<div class="checkout" id="checkout">
-
-	<p>1. Shipping → 2. Payment → 3. Confirmation</p>
 	<div class="grid gap">
 		<div class="col-xs-12 col-md-8"><div class="card soft">
 			<h2>Shipping</h2>
-			<form action="#payment" method="get">
+			<form onsubmit="location.hash='payment'; return false;">
 				<div class="grid gap">
 				<div class="col-xs-12 col-md-6"><div class="form-control">
 					<label class="form-label" for="first-name">First Name</label>

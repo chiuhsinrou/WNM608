@@ -29,7 +29,7 @@ $users_array = file_get_json("../data/users.json");
 			<?php  
 
 			for ($i=0; $i <count($notes_object->notes) ; $i++) { 
-				echo "<li>{$notes_object->notes[$i]}</li>"// code...
+				echo "<li>{$notes_object->notes[$i]}</li>";
 			}
 
 			?>

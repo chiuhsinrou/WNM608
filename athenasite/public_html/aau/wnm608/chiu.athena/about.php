@@ -20,9 +20,9 @@ include_once "lib/php/functions.php";
 			<p>Furniture designed for modern living.</p>
 			<p>HYGGE is a modern furniture store for people who enjoy simple, functional, and timeless interiors.</p>
 			<p>Our collection includes chairs, tables, storage, lighting, and home accessories for everyday living.</p>
-		</div>
+		
 		<p><a href="product_list.php">View Collection &rarr;</a></p>
 	</div>
-
+</div>
 </body>
 </html>

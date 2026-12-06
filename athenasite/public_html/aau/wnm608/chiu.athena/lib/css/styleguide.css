@@ -76,6 +76,7 @@ a:hover {
 .flex-justify-center { justify-content:center; }
 
 .flex-column { flex-direction:column; }
+.flex-wrap: { flex-wrap:wrap; }
 
 /* GRID SYSTEM */
 
@@ -208,6 +209,7 @@ a:hover {
 	background-color:var(--color-neutral-medium);
 	color:var(--color-main-dark);
 	line-height:var(--header-height) ;
+	padding-left: 1em;
 }
 
 .navbar h1 {
